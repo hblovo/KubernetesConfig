@@ -14,17 +14,17 @@ patches:
 
 images:
   - name: TODO_APP_IMAGE
-    newName: hblovo66/todo-app
-    newTag: "2.6"
+    newName: ghcr.io/hblovo/todo-app
+    digest: sha256:63333cd7afcf639d919c14336e56f2c65f2ae6c8d1b462caaf8ce49d5ac7c33e
   - name: TODO_BACKEND_IMAGE
-    newName: hblovo66/todo-backend
-    newTag: "2.10"
+    newName: ghcr.io/hblovo/todo-backend
+    digest: sha256:7166d99eda3a3976054592ebf94ffe2b43b0b04a0a02ef35f23cc7e792cbd782
   - name: TODO_CRONJOB_IMAGE
-    newName: hblovo66/todo-cronjob
-    newTag: "2.9"
+    newName: ghcr.io/hblovo/todo-cronjob
+    digest: sha256:4e592d8b873fca459b573b4816ebd6a75cbd1bbb15d04a6d7ff18e3ad966d366
   - name: TODO_BACKUP_IMAGE
-    newName: hblovo66/todo-backup
-    newTag: "3.7"
+    newName: ghcr.io/hblovo/todo-backup
+    digest: sha256:c16fd23dbcf85e1172a1330b68a7d06a43db07062400701b2a649842f89d6d37
   - name: BROADCASTER_IMAGE
-    newName: hblovo66/broadcaster
-    newTag: "4.6"
+    newName: ghcr.io/hblovo/broadcaster
+    digest: sha256:f61e63ce62f3a29d069b9b730dc428da43f13fb83025202d36c6ed1c85af3052

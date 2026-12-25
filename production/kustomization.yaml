@@ -9,16 +9,16 @@ resources:
 images:
   - name: TODO_APP_IMAGE
     newName: ghcr.io/hblovo/todo-app
-    digest: sha256:63333cd7afcf639d919c14336e56f2c65f2ae6c8d1b462caaf8ce49d5ac7c33e
+    digest: sha256:24abc99dbc0af20de6813d8c92e5eb49e6a326201c18eb75bf8fd04490982c78
   - name: TODO_BACKEND_IMAGE
     newName: ghcr.io/hblovo/todo-backend
-    digest: sha256:7166d99eda3a3976054592ebf94ffe2b43b0b04a0a02ef35f23cc7e792cbd782
+    digest: sha256:e974bb3a431219a3940f9ea6237bd9c5d3e542e62d7e299e15d2618fa8e36810
   - name: TODO_CRONJOB_IMAGE
     newName: ghcr.io/hblovo/todo-cronjob
-    digest: sha256:4e592d8b873fca459b573b4816ebd6a75cbd1bbb15d04a6d7ff18e3ad966d366
+    digest: sha256:f914808c0f853e3d4a2e900d26b825fb129073020c190a9be27944c68c860b43
   - name: TODO_BACKUP_IMAGE
     newName: ghcr.io/hblovo/todo-backup
-    digest: sha256:c16fd23dbcf85e1172a1330b68a7d06a43db07062400701b2a649842f89d6d37
+    digest: sha256:a2c3e3636aa5d2f2937fd177b3a4f7a1818c562d5823d6f772af203750afe589
   - name: BROADCASTER_IMAGE
     newName: ghcr.io/hblovo/broadcaster
-    digest: sha256:f61e63ce62f3a29d069b9b730dc428da43f13fb83025202d36c6ed1c85af3052
+    digest: sha256:c2e2a53cbd372680a6b2724499a5dd6bc9ae1e8272c3a981e3d27e2436d27774
